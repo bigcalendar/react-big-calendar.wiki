@@ -49,6 +49,10 @@ unzip stylesheets.zip -d app/assets && rm stylesheets.zip && mv app/assets/rails
 ```
 
 Add the css of your calendar
+```scss
+// app/assets/stylesheets/application.scss
+@import "react-big-calendar/lib/css/react-big-calendar.css"
+```
 
 # 3 Use react-big-calendar with an array
 
